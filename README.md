@@ -29,7 +29,6 @@ This repository contains the 3D CAD model and 2D manufacturing technical drawing
 
 * `ornek_parca_2.PDF` – Detailed 2D manufacturing drawing with orthographic and section views.
 * `ornek_parca_2.jpg` – 3D isometric visual reference of the component.
-* *(Add your .STEP / .SLDPRT filenames here)* – Native and neutral 3D CAD files.
 
 ## 🛠️ Software Used
-* CAD Modeling & Drafting: *[Kullandığın programın adını buraya yaz, örn: SolidWorks / Autodesk Inventor / Fusion 360]*
+* CAD Modeling & Drafting: *SolidWorks 2026*
