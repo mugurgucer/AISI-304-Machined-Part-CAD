@@ -2,7 +2,7 @@
 
 This repository contains the 3D CAD model and 2D manufacturing technical drawing of a custom-designed mechanical component, engineered for CNC milling operations.
 
-![Part Preview](ornek_parca_2.png)
+![Part Preview](ornek_parca_2_1.pdf)
 
 ## 📋 Technical Specifications
 
