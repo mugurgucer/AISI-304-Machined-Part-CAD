@@ -2,7 +2,7 @@
 
 This repository contains the 3D CAD model and 2D manufacturing technical drawing of a custom-designed mechanical component, engineered for CNC milling operations.
 
-![Part Preview](ornek_parca_2_1.pdf)
+![Part Preview](Cizimresim.png)
 
 ## 📋 Technical Specifications
 
@@ -27,8 +27,8 @@ This repository contains the 3D CAD model and 2D manufacturing technical drawing
 
 ## 📂 Repository Contents
 
-* `ornek_parca_2.PDF` – Detailed 2D manufacturing drawing with orthographic and section views.
-* `ornek_parca_2.png` – 3D isometric visual reference of the component.
+* `ornek_parca_2.png` – Detailed 2D manufacturing drawing with orthographic and section views.
+* `ornek_parca_2_1.pdf` – 3D isometric visual reference of the component.
 
 ## 🛠️ Software Used
 * CAD Modeling & Drafting: *SolidWorks 2026*
